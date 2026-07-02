@@ -1,0 +1,10 @@
+[
+  {
+    "id": "dataStaticUrls",
+    "url": "http://localhost:8765/urls.json"
+  },
+  {
+    "id": "dataStaticMaps",
+    "url": "http://localhost:8765/maps.json"
+  }
+]
